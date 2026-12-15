@@ -1,0 +1,8 @@
+{
+ "bot_token": "123456789:REPLACE_WITH_BOTFATHER_TOKEN",
+ "owner_id": 0,
+ "public_channels": ["jimi_USPS", "ben_usps", "onebrokerageloads"],
+ "api_id": 0,
+ "api_hash": "REPLACE_WITH_MY_TELEGRAM_ORG_API_HASH",
+ "preapproved": []
+}

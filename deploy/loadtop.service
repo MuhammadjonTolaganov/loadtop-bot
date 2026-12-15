@@ -1,0 +1,17 @@
+[Unit]
+Description=LoadTop Telegram load-finder bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=loadtop
+WorkingDirectory=/opt/loadtop-bot
+ExecStart=/opt/loadtop-bot/.venv/bin/python -u load_bot.py
+Restart=always
+RestartSec=15
+Environment=PYTHONUNBUFFERED=1
+Environment=TZ=America/New_York
+
+[Install]
+WantedBy=multi-user.target

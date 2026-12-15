@@ -1,0 +1,19 @@
+# --- secrets / sirlar ---
+config.json
+*.session
+*.session-journal
+.env
+# --- runtime data / ish ma'lumotlari ---
+searches.json
+seen.json
+geocache.json
+media_done.json
+media_tmp/
+*.log
+.load_bot.lock
+*.bak*
+# --- python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
